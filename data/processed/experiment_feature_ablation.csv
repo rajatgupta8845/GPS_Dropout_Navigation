@@ -1,0 +1,5 @@
+feature_set,n_features,ml_rmse,improvement_percent
+A: IMU only,6,6.614003357059846,-17.57
+B: +Speed,7,10.549747079539141,-87.53
+C: +Speed+Heading,8,5.5304215790560045,1.69
+D: Full feature set,27,5.377564466752308,4.41
